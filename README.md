@@ -1,4 +1,4 @@
-# 👋 Olá, eu sou o Allan Christian!
+# 👋 Olá, Bem-Vindo ao início do meu mundo!
 
 🧪 **QA Automation** focado em qualidade de software, automação de testes E2E, APIs e boas práticas de engenharia.
 🎓 Iniciando graduação em **Engenharia de Software** (Jan/2027).
