@@ -22,7 +22,7 @@
 
 - **Automação E2E Web** com Cypress, BDD (Cucumber), Custom Commands e Fixtures
 - **Qualidade de Código & CI/CD** com ESLint, Prettier, relatórios HTML e GitHub Actions
-- **Em evolução:** projetos práticos de testes de API REST com Postman, SQL, Python e gestão de testes com Jira. 
+- **Em evolução:** SQL, Python e gestão de testes com Jira. 
 
 ---
 
